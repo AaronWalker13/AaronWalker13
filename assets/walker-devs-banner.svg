@@ -7,6 +7,11 @@
 </defs>
 <style>
  @media (prefers-reduced-motion: no-preference) {
+ .crawler { animation: crawl 6s steps(84, end) 1 both; }
+ .step-a { animation: gait .28s steps(2,end) 21 alternate; transform-origin: 11px 19px; }
+ .step-b { animation: gait .28s steps(2,end) 21 alternate-reverse; transform-origin: 17px 19px; }
+ @keyframes crawl { from { transform: translateX(0px) } to { transform: translateX(802px) } }
+ @keyframes gait { from { transform: rotate(-13deg) } to { transform: rotate(13deg) } }
  .pulse { animation: trace 2.8s cubic-bezier(.24,.67,.33,1) 1 both; }
  @keyframes trace { from { stroke-dashoffset: 410; opacity:.15 } to { stroke-dashoffset: 0; opacity:1 } }
  }
@@ -15,6 +20,16 @@
  <rect width="1000" height="280" fill="url(#bg)"/>
  <path d="M620 0H1000V280H560Z" fill="url(#grid)"/>
  <path d="M0 0H1000" fill="none" stroke="#00c8ff" stroke-width="8"/>
+ <path d="M67 41H935" stroke="#335466" stroke-width="1" stroke-dasharray="3 6"/>
+ <g transform="translate(75 16)" aria-hidden="true">
+   <g class="crawler">
+    <path d="M7 14l-3 3m17-3 3 3M14 5V2" stroke="#00c8ff" stroke-width="2" stroke-linecap="round"/>
+    <rect x="7" y="6" width="14" height="12" rx="3" fill="#00c8ff"/>
+    <path d="M11 12h.1m5.9 0h.1" stroke="#101e29" stroke-width="2" stroke-linecap="round"/>
+    <path class="step-a" d="M11 18v5h-3" stroke="#00c8ff" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path class="step-b" d="M17 18v5h3" stroke="#00c8ff" stroke-width="2" stroke-linecap="round" fill="none"/>
+   </g>
+ </g>
  <path d="M68 211H903" stroke="#335466" stroke-width="2"/>
  <path class="pulse" d="M68 211H472" fill="none" stroke="#00c8ff" stroke-width="4" stroke-linecap="round" stroke-dasharray="410" stroke-dashoffset="0"/>
  <g fill="#a3def0" font-family="ui-monospace,Consolas,monospace" font-size="20" letter-spacing="3"><text x="68" y="72">WALKER BRANHAM</text><text x="68" y="248">WEB DEVELOPMENT / SOUTHWEST VIRGINIA</text></g>
