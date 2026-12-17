@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">Walker Devs</title><desc id="desc">Walker Branham, web developer in Southwest Virginia. Dark banner with cyan details.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e29"/><stop offset="1" stop-color="#0a1018"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#213b4c" stroke-width="1"/></pattern>
+ <clipPath id="frame"><rect x="2" y="2" width="996" height="276" rx="24"/></clipPath>
+</defs>
+<style>
+ @media (prefers-reduced-motion: no-preference) {
+ .pulse { animation: trace 2.8s cubic-bezier(.24,.67,.33,1) 1 both; }
+ @keyframes trace { from { stroke-dashoffset: 410; opacity:.15 } to { stroke-dashoffset: 0; opacity:1 } }
+ }
+</style>
+<g clip-path="url(#frame)">
+ <rect width="1000" height="280" fill="url(#bg)"/>
+ <path d="M620 0H1000V280H560Z" fill="url(#grid)"/>
+ <path d="M0 0H1000" fill="none" stroke="#00c8ff" stroke-width="8"/>
+ <path d="M68 211H903" stroke="#335466" stroke-width="2"/>
+ <path class="pulse" d="M68 211H472" fill="none" stroke="#00c8ff" stroke-width="4" stroke-linecap="round" stroke-dasharray="410" stroke-dashoffset="0"/>
+ <g fill="#a3def0" font-family="ui-monospace,Consolas,monospace" font-size="20" letter-spacing="3"><text x="68" y="72">WALKER BRANHAM</text><text x="68" y="248">WEB DEVELOPMENT / SOUTHWEST VIRGINIA</text></g>
+ <text x="64" y="167" fill="#f6fbff" font-family="system-ui,Segoe UI,sans-serif" font-size="91" font-weight="760" letter-spacing="-4">Walker Devs</text>
+ <path d="m801 99-32 29 32 29m66-58 32 29-32 29m-18-71-29 84" fill="none" stroke="#00c8ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="2" y="2" width="996" height="276" rx="24" fill="none" stroke="#34576b" stroke-width="2"/>
+</svg>
