@@ -18,6 +18,22 @@ I designed, coded, and deployed my own portfolio. I kept the motion subtle and g
 - **WordPress:** Divi and Elementor builds, mobile fixes, and updates owners can make themselves.
 - **Practical improvements:** Clear buttons, simpler navigation, and pages you can use on a phone.
 
+## Technical skills
+
+- **Full-stack web development:** HTML, CSS, JavaScript, Tailwind CSS, Node.js, and working with APIs.
+- **WordPress:** Divi, Elementor, custom styling, and mobile layout fixes.
+- **AI engineering:** AI-assisted development, prompt engineering, and prompt-injection awareness.
+- **Cybersecurity:** Web security fundamentals, safer configuration, and keeping credentials out of public code.
+- **Search:** Technical SEO, Google Search Console, and AEO (answer engine optimization).
+
 ## On my workbench
 
 I’m polishing spacing and type on Walker Devs and working on small, focused WordPress improvements. I like projects where you can point to one thing that works better after the change.
+
+> **Portfolio in progress:** Most of my work isn’t available to browse here yet. I’m working on pushing public-ready projects and write-ups to GitHub as soon as I can so you can see what I build.
+
+## Profile views
+
+![Approximate GitHub profile views](https://komarev.com/ghpvc/?username=AaronWalker13&label=Profile%20views&color=006b87&style=flat-square)
+
+<sub>Approximate page hits, not unique visitors.</sub>
