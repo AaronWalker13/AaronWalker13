@@ -8,7 +8,13 @@ I’m a web developer and former Army medic in Southwest Virginia. I build websi
 
 **[Visit Walker Devs](https://walkerdevs.com) · [See my projects](https://github.com/AaronWalker13?tab=repositories)**
 
-## Featured build · Walker Devs
+## Flagship project: PacketVerse
+
+I’m building PacketVerse to help beginners see what happens when computers talk to each other. Follow a packet through a network, build your own setup, and troubleshoot a help-desk ticket in a browser-based 3D campus.
+
+**[Explore PacketVerse on GitHub](https://github.com/AaronWalker13/PacketVerse)**
+
+## Walker Devs website
 
 I designed, coded, and deployed my own portfolio. I kept the motion subtle and gave visitors a clear way to find my work, pricing, and contact info. The production code stays private.
 
