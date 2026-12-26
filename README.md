@@ -26,6 +26,8 @@ I designed, coded, and deployed my own portfolio. I kept the motion subtle and g
 
 ## Technical skills
 
+- **C++17 and network simulation:** Built the original PacketVerse simulator to model packet routing and what happens when a link goes down.
+- **Browser-based 3D:** Used JavaScript, Three.js, and WebGL to build the PacketVerse campus and visualize packet movement.
 - **Full-stack web development:** HTML, CSS, JavaScript, Tailwind CSS, Node.js, and working with APIs.
 - **WordPress:** Divi, Elementor, custom styling, and mobile layout fixes.
 - **AI engineering:** AI-assisted development, prompt engineering, and prompt-injection awareness.
